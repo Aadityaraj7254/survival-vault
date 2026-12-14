@@ -1,0 +1,31 @@
+[project]
+name = "vault"
+version = "0.1.0"
+description = "Local knowledge-base extraction, cleaning, chunking, and retrieval"
+readme = "README.md"
+authors = [
+    { name = "Aadityaraj7254", email = "aadityakumar82278@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "langdetect>=1.0.9",
+    "libzim>=3.13.1",
+    "numpy>=2.5.4",
+    "pydantic>=2.14.1",
+    "sentence-transformers>=6.2.0",
+    "sqlite-vec>=0.1.9",
+]
+
+[project.scripts]
+vault = "vault:main"
+
+[build-system]
+requires = ["uv_build>=0.13.3,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.17.1",
+]
